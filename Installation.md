@@ -1,5 +1,5 @@
 # Requirements
-1. macOS (Linux soon!)
+1. macOS (Linux and iOS soon!)
 2. Swift 3.0
 3. An internet connection
 
